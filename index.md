@@ -3,6 +3,11 @@ layout: home
 background: 'assets/images/header.jpg'
 ---
 
+<div class="notice-callout" data-expires="2026-12-26">
+  <span class="notice-label">Christmas</span>
+  <p><strong>Christmas Day Mass:</strong> Friday, 25 December, at 12:00 noon at St. Elisabeth, Oberstraße 67.</p>
+</div>
+
 ## Welcome!
 <img src="assets/images/home.jpg" alt="St. Elisabeth Church in Hamburg" style="width: 200px; float: right; margin: 0 0 20px 20px;">
 
