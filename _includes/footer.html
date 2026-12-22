@@ -1,75 +1,63 @@
-<!-- Footer -->
-
-<hr>
-
-<footer>
-  <div class="container">
-    <div class="row">
-      <div class="col-lg-8 col-md-10 mx-auto">
-        <ul class="list-inline text-center">
-          {% if site.email %}
-          <li class="list-inline-item">
-            <a href="mailto:{{ site.email | encode_email }}">
-              <span class="fa-stack fa-lg">
-                <i class="fas fa-circle fa-stack-2x"></i>
-                <i class="far fa-envelope fa-stack-1x fa-inverse"></i>
-              </span>
-            </a>
-          </li>
-          {% endif %}
-          {% if site.twitter_username %}
-          <li class="list-inline-item">
-            <a href="https://twitter.com/{{ site.twitter_username }}">
-              <span class="fa-stack fa-lg">
-                <i class="fas fa-circle fa-stack-2x"></i>
-                <i class="fab fa-twitter fa-stack-1x fa-inverse"></i>
-              </span>
-            </a>
-          </li>
-          {% endif %}
-          {% if site.facebook_username %}
-          <li class="list-inline-item">
-            <a href="https://www.facebook.com/{{ site.facebook_username }}">
-              <span class="fa-stack fa-lg">
-                <i class="fas fa-circle fa-stack-2x"></i>
-                <i class="fab fa-facebook-f fa-stack-1x fa-inverse"></i>
-              </span>
-            </a>
-          </li>
-          {% endif %}
-          {% if site.linkedin_username %}
-          <li class="list-inline-item">
-            <a href="https://www.linkedin.com/in/{{ site.linkedin_username }}">
-              <span class="fa-stack fa-lg">
-                <i class="fas fa-circle fa-stack-2x"></i>
-                <i class="fab fa-linkedin fa-stack-1x fa-inverse"></i>
-              </span>
-            </a>
-          </li>
-          {% endif %}
-          {% if site.github_username %}
-          <li class="list-inline-item">
-            <a href="https://github.com/{{ site.github_username }}">
-              <span class="fa-stack fa-lg">
-                <i class="fas fa-circle fa-stack-2x"></i>
-                <i class="fab fa-github fa-stack-1x fa-inverse"></i>
-              </span>
-            </a>
-          </li>
-          {% endif %}
-          {% if site.instagram_username %}
-          <li class="list-inline-item">
-            <a href="https://instagram.com/{{ site.instagram_username }}">
-              <span class="fa-stack fa-lg">
-                <i class="fas fa-circle fa-stack-2x"></i>
-                <i class="fab fa-instagram fa-stack-1x fa-inverse"></i>
-              </span>
-            </a>
-          </li>
-          {% endif %}
-        </ul>
-        <p class="copyright text-muted">Copyright &copy; {{ site.author }} {{ 'now' | date: "%Y" }}</p>
+<footer class="site-footer">
+  <div class="site-container">
+    <div class="footer-grid">
+      <div class="footer-brand-col">
+        <a class="footer-brand" href="{{ '/' | relative_url }}">
+          <svg width="26" height="26" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+            <rect width="28" height="28" rx="8" fill="rgba(255,255,255,0.12)"/>
+            <path d="M14 5.5v17M10 10.5h8" stroke="#7ED0C6" stroke-width="2.2" stroke-linecap="round"/>
+          </svg>
+          <span>{{ site.data.parish.short_name }}</span>
+        </a>
+        <p class="footer-desc">
+          {{ site.data.parish.name }}<br>
+          {{ site.data.parish.church_name }} · Pfarrei {{ site.data.parish.parish }}
+        </p>
       </div>
+
+      <div>
+        <h2 class="footer-heading">Community</h2>
+        <ul class="footer-links">
+          {% for page_detail in site.page_list %}
+          <li><a href="{{ page_detail.page.url | relative_url }}">{{ page_detail.page.name }}</a></li>
+          {% endfor %}
+        </ul>
+      </div>
+
+      <div>
+        <h2 class="footer-heading">Visit &amp; Contact</h2>
+        <ul class="footer-links">
+          <li>{{ site.data.parish.street }}</li>
+          <li>{{ site.data.parish.postal_code }} {{ site.data.parish.city }} ({{ site.data.parish.neighborhood }})</li>
+          <li><a href="mailto:{{ site.data.parish.email }}">{{ site.data.parish.email }}</a></li>
+          <li><a href="tel:+4940696383870">Parish Office: {{ site.data.parish.parish_office_phone }}</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h2 class="footer-heading">Connect</h2>
+        <div class="footer-social">
+          <a class="footer-social-link" href="{{ site.data.parish.facebook_page_url }}" target="_blank" rel="noopener" aria-label="Facebook Page">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg>
+            <span>Facebook Page</span>
+          </a>
+          <a class="footer-social-link" href="{{ site.data.parish.facebook_group_url }}" target="_blank" rel="noopener" aria-label="Facebook Group">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            <span>Facebook Group</span>
+          </a>
+          <a class="footer-social-link" href="{{ '/newsletter' | relative_url }}">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            <span>Monthly Newsletter</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; {{ 'now' | date: "%Y" }} {{ site.author }}. All rights reserved.</p>
+      <p class="footer-meta">
+        Sunday Mass at {{ site.data.parish.mass_schedule.time }} · {{ site.data.parish.address_full }}
+      </p>
     </div>
   </div>
 </footer>
