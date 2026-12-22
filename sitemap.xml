@@ -1,0 +1,15 @@
+---
+layout: null
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{% for p in site.pages %}
+  {% if p.url != '/404.html' and p.url != '/assets/main.css' and p.url != '/robots.txt' and p.url != '/sitemap.xml' and p.url != '/feed.xml' and p.sitemap != false and p.layout %}
+  <url>
+    <loc>{{ p.url | replace: 'index.html', '' | absolute_url }}</loc>
+    <changefreq>{% if p.url == '/' or p.url == '/events' %}weekly{% else %}monthly{% endif %}</changefreq>
+    <priority>{% if p.url == '/' %}1.0{% elsif p.url == '/sacraments' or p.url == '/ministries' or p.url == '/events' %}0.8{% else %}0.6{% endif %}</priority>
+  </url>
+  {% endif %}
+{% endfor %}
+</urlset>

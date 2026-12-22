@@ -1,19 +1,39 @@
-<!-- Navigation -->
-<nav class="navbar navbar-expand-lg navbar-light fixed-top" id="mainNav">
-  <div class="container">
-    <a class="navbar-brand" href="{{"/" | relative_url }}">{{ site.short_title | escape }}</a>
-    <button class="navbar-toggler navbar-toggler-right" type="button" data-toggle="collapse" data-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
-      Menu
-      <i class="fa fa-bars"></i>
+<header class="site-header" id="siteHeader">
+  <div class="site-container nav-inner">
+    <a class="brand" href="{{ '/' | relative_url }}" aria-label="{{ site.title | escape }} home">
+      <svg class="brand-mark" width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+        <rect width="28" height="28" rx="8" fill="#EBF4F2"/>
+        <path d="M14 5.5v17M10 10.5h8" stroke="#1E6B63" stroke-width="2.2" stroke-linecap="round"/>
+      </svg>
+      <span class="brand-text">{{ site.short_title | escape }}</span>
+    </a>
+
+    <button class="nav-toggle" id="navToggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="siteNav">
+      <span class="nav-toggle-bar"></span>
+      <span class="nav-toggle-bar"></span>
+      <span class="nav-toggle-bar"></span>
     </button>
-    <div class="collapse navbar-collapse" id="navbarResponsive">
-      <ul class="navbar-nav ml-auto">
+
+    <nav class="site-nav" id="siteNav" aria-label="Main navigation">
+      <ul class="nav-list">
         {% for page_detail in site.page_list %}
-        <li class="nav-item">
-          <a class="nav-link" href="{{page_detail.page.url | relative_url}}">{{page_detail.page.name}}</a>
-        </li>
+          {% assign target_url = page_detail.page.url %}
+          {% assign is_active = false %}
+          {% if target_url == '/' and (page.url == '/' or page.url == '/index.html') %}
+            {% assign is_active = true %}
+          {% elsif target_url != '/' and page.url contains target_url %}
+            {% assign is_active = true %}
+          {% endif %}
+          <li>
+            <a class="nav-link{% if is_active %} is-active{% endif %}" href="{{ target_url | relative_url }}"{% if is_active %} aria-current="page"{% endif %}>
+              {{ page_detail.page.name }}
+            </a>
+          </li>
         {% endfor %}
+        <li class="nav-cta-item">
+          <a class="btn btn-primary btn-sm" href="{{ '/#mass-times' | relative_url }}">Mass Times</a>
+        </li>
       </ul>
-    </div>
+    </nav>
   </div>
-</nav>
+</header>

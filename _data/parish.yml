@@ -1,0 +1,58 @@
+# Single source of truth for recurring parish details and SEO structured data.
+name: Hamburg English Speaking Catholic Community
+short_name: Hamburg Catholics
+parish: Heilig Geist
+church_name: St. Elisabeth Church
+street: Oberstraße 67
+postal_code: "20149"
+city: Hamburg
+neighborhood: Harvestehude
+country: DE
+address_full: Oberstraße 67, 20149 Hamburg
+email: st-elisabeth@hamburg-catholics.de
+parish_office_phone: "040 696 3838 70"
+parish_office_email: pfarrei@heiliggeist.org
+maps_embed_url: "https://maps.google.com/maps?q=Kath.%20Kirchengemeinde%20St.%20Elisabeth%20Hamburg&t=&z=14&ie=UTF8&iwloc=&output=embed"
+maps_link_url: "https://www.google.com/maps/search/?api=1&query=Kath.+Kirchengemeinde+St.+Elisabeth+Hamburg+Oberstra%C3%9Fe+67+20149+Hamburg"
+calendar_embed_url: "https://calendar.google.com/calendar/embed?src=f2ojs1s4actrrbvtceqc59bl1s%40group.calendar.google.com&ctz=Europe%2FBerlin&mode=AGENDA&showTitle=0&showNav=1&showDate=1&showPrint=0&showTabs=0&showCalendars=0&showTz=0&color=%231E6B63&bgcolor=%23ffffff"
+calendar_add_url: "https://calendar.google.com/calendar/u/0?cid=ZjJvanMxczRhY3RycmJ2dGNlcWM1OWJsMXNAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ"
+facebook_page_url: "https://www.facebook.com/hescc"
+facebook_group_url: "https://www.facebook.com/groups/hescc"
+
+mass_schedule:
+  day: Sundays
+  time: "12:00 noon"
+  language: English
+  confession: "10:30 am–11:30 am"
+
+pastor:
+  name: Fr. Germain
+  email: germain.gouen@erzbistum-hamburg.de
+  office_hours: "Wednesdays and Thursdays, 10:00 am–4:00 pm"
+  office_location: "in the office at St. Elisabeth"
+  confession_hours: "10:30 am–11:30 am"
+  photo: /assets/images/fr_germain_gouen.jpg
+  bio: >-
+    Fr. Germain hails from Cameroon. Before coming to us, he was based in Husum
+    as part of the regional ministry team for Northern Schleswig-Holstein. He
+    served as a tourism chaplain along the North Sea coast, offering pastoral
+    care and services to seasonal travelers and holiday-makers visiting the
+    area. We are delighted that the continued flourishing of his pastoral
+    calling will happen with us.
+
+partner_churches:
+  - name: St. Elisabeth
+    neighborhood: Harvestehude
+    role: Home church
+    url: "https://heiliggeist.org/st-elisabeth/"
+    description: The website of our home church in the Harvestehude neighborhood.
+  - name: St. Antonius
+    neighborhood: Winterhude
+    role: Partner church
+    url: "https://heiliggeist.org/st-antonius/"
+    description: Our partner church in the Winterhude neighborhood.
+  - name: St. Bonifatius
+    neighborhood: Eimsbüttel
+    role: Partner church
+    url: "https://heiliggeist.org/st-bonifatius/"
+    description: Our partner church in the Eimsbüttel neighborhood.
