@@ -3,36 +3,28 @@ layout: default
 seo_title: English Catholic Mass in Hamburg
 description: Catholic Mass in English every Sunday at 12 noon at St. Elisabeth Church, Oberstraße 67, Hamburg. Confession, sacraments and children's catechism in English.
 ---
-<section class="hero on-green">
-  <div class="wrap hero__home">
-    <h1>English Catholic Mass in Hamburg, Sundays at 12 noon</h1>
-    <div class="hero__side">
-      <p class="lead">St. Elisabeth Church<br>Oberstraße 67, 20149 Hamburg</p>
-      <div class="buttons">
-        <a class="button" href="https://www.google.com/maps/search/?api=1&amp;query=Kath.+Kirchengemeinde+St.+Elisabeth+Hamburg">Get directions</a>
-        <a class="button button--outline" href="{{ '/events' | relative_url }}">See all events</a>
-      </div>
+<section class="on-dark">
+  <img class="relief" src="{{ '/assets/images/altarpiece.jpg' | relative_url }}" width="1800" height="375" fetchpriority="high" alt="Bronze altarpiece at St. Elisabeth, Hamburg, showing the Crucifixion and Resurrection between two processions of people">
+  <div class="wrap panels">
+    <div class="panels__title"><h1>English Catholic Mass in Hamburg</h1></div>
+    <div class="panels__time">
+      <p class="panels__big">Every Sunday<br>at 12:00 noon</p>
+      <p class="panels__small">Confession from 10:30 am</p>
+    </div>
+    <div class="panels__place">
+      <p class="panels__big">St. Elisabeth</p>
+      <p class="panels__small">Oberstraße 67, 20149 Hamburg</p>
+      <a class="button" href="https://www.google.com/maps/search/?api=1&amp;query=Kath.+Kirchengemeinde+St.+Elisabeth+Hamburg">Get directions</a>
     </div>
   </div>
 </section>
 
 {% include notices.html %}
 
-<section class="wrap section split split--timetable">
-  <div class="stack">
-    <h2>Your Sunday at St.&nbsp;Elisabeth</h2>
-    <p>Come for Mass, or make a morning of it. Here is what happens around the church and Parish Hall.</p>
-  </div>
-  {% include sunday.html %}
-</section>
-
-<section class="wrap section split split--even">
-  <img src="{{ '/assets/images/altar-st-elisabeth.jpg' | relative_url }}" width="1086" height="869" loading="lazy" alt="The altar, seven-branched candlestick and bronze reliefs at St. Elisabeth Church in Hamburg">
-  <div class="stack">
-    <h2>Welcome!</h2>
-    <p>We are a vibrant community of English-speaking Catholics from across the globe. Whether you are moving to Hamburg permanently, on a temporary assignment, or just passing through the city as a traveler, you are welcome to celebrate mass with us in English.</p>
-    <p>To stay up to date on activities and opportunities, please subscribe to our <a href="{{ '/newsletter' | relative_url }}">monthly email newsletter</a>.</p>
-  </div>
+<section class="wrap section welcome">
+  <h2>Welcome!</h2>
+  <p class="lead">We are a vibrant community of English-speaking Catholics from across the globe. Whether you are moving to Hamburg permanently, on a temporary assignment, or just passing through the city as a traveler, you are welcome to celebrate mass with us in English.</p>
+  <p>To stay up to date on activities and opportunities, please subscribe to our <a href="{{ '/newsletter' | relative_url }}">monthly email newsletter</a>.</p>
 </section>
 
 <section class="wrap section" id="mass-time-and-location">
@@ -46,26 +38,38 @@ description: Catholic Mass in English every Sunday at 12 noon at St. Elisabeth C
   </div>
 </section>
 
-<section class="wrap section stack stack--wide">
-  <h2>Sacraments in English</h2>
-  <ul class="rows">
-    {% for item in site.data.sacraments %}{% unless item.id == 'sacramental-documents' %}
-    <li><a href="{{ '/sacraments' | relative_url }}#{{ item.id }}"><strong>{{ item.name }}</strong><span>{{ item.summary }}</span></a></li>
-    {% endunless %}{% endfor %}
-  </ul>
-</section>
-
-<section class="wrap section stack stack--wide">
-  <h2>Get involved</h2>
-  <ul class="cards">
-    {% for item in site.data.ministries %}
-    <li><a href="{{ '/ministries' | relative_url }}#{{ item.id }}">{{ item.name }}</a><p>{{ item.summary }}</p></li>
-    {% endfor %}
-  </ul>
+<section class="section">
+  <div class="on-dark">
+    <div class="wrap doors">
+      <div>
+        <h2>Come to Mass</h2>
+        <ul class="plain-list">
+          {% for item in site.data.sunday %}
+          <li><strong>{{ item.name }}</strong><br><span>{% if item.time == "After" %}After Mass{% else %}{{ item.time }}{% endif %}, {{ item.when | replace: 'Every', 'every' | replace: 'Last', 'last' | replace: 'Once', 'once' }}. {{ item.details }}.</span></li>
+          {% endfor %}
+        </ul>
+      </div>
+      <div>
+        <h2>Receive the sacraments</h2>
+        <ul class="plain-list">
+          {% for item in site.data.sacraments %}
+          <li><a href="{{ '/sacraments' | relative_url }}#{{ item.id }}"><strong>{{ item.name }}</strong><br><span>{{ item.summary }}</span></a></li>
+          {% endfor %}
+        </ul>
+      </div>
+      <div>
+        <h2>Take part</h2>
+        <ul class="plain-list">
+          {% for item in site.data.ministries %}
+          <li><a href="{{ '/ministries' | relative_url }}#{{ item.id }}"><strong>{{ item.name }}</strong><br><span>{{ item.summary }}</span></a></li>
+          {% endfor %}
+        </ul>
+      </div>
+    </div>
+  </div>
 </section>
 
 <section class="wrap section split split--even" id="our-pastor">
-  <img class="portrait" src="{{ '/assets/images/fr_germain_gouen.jpg' | relative_url }}" width="600" height="799" loading="lazy" alt="Fr. Germain, pastor of the English-speaking Catholic community in Hamburg">
   <div class="stack">
     <h2>Our Pastor, Fr.&nbsp;Germain</h2>
     <p>Fr. Germain hails from Cameroon. Before coming to us, he was based in Husum as part of the regional ministry team for Northern Schleswig-Holstein. He served as a tourism chaplain along the North Sea coast, offering pastoral care and services to seasonal travelers and holiday-makers visiting the area. We are delighted that the continued flourishing of his pastoral calling will happen with us.</p>
@@ -75,9 +79,12 @@ description: Catholic Mass in English every Sunday at 12 noon at St. Elisabeth C
       <div><dt>Sunday confession</dt><dd>10:30 am–11:30 am</dd></div>
     </dl>
   </div>
+  <img class="portrait" src="{{ '/assets/images/fr_germain_gouen.jpg' | relative_url }}" width="600" height="799" loading="lazy" alt="Fr. Germain, pastor of the English-speaking Catholic community in Hamburg">
 </section>
 
-<section class="band section">
+<img class="sanctuary" src="{{ '/assets/images/sanctuary.jpg' | relative_url }}" width="2000" height="546" loading="lazy" alt="The sanctuary of St. Elisabeth Church in Hamburg, with altar, candlestick, tabernacle and bronze reliefs">
+
+<section class="band">
   <div class="wrap split split--even split--end">
     <div class="stack">
       <h2>Monthly newsletter</h2>
