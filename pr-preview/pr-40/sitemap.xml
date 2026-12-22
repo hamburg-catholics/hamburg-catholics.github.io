@@ -7,7 +7,7 @@
 
   
   <url>
-    <loc>https://hamburg-catholics.de/events</loc>
+    <loc>https://hamburg-catholics.de/pr-preview/pr-40/events</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -15,7 +15,7 @@
 
   
   <url>
-    <loc>https://hamburg-catholics.de/</loc>
+    <loc>https://hamburg-catholics.de/pr-preview/pr-40/</loc>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -25,7 +25,7 @@
 
   
   <url>
-    <loc>https://hamburg-catholics.de/ministries</loc>
+    <loc>https://hamburg-catholics.de/pr-preview/pr-40/ministries</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -33,7 +33,7 @@
 
   
   <url>
-    <loc>https://hamburg-catholics.de/newsletter</loc>
+    <loc>https://hamburg-catholics.de/pr-preview/pr-40/newsletter</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -41,7 +41,7 @@
 
   
   <url>
-    <loc>https://hamburg-catholics.de/resources</loc>
+    <loc>https://hamburg-catholics.de/pr-preview/pr-40/resources</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -51,7 +51,7 @@
 
   
   <url>
-    <loc>https://hamburg-catholics.de/sacraments</loc>
+    <loc>https://hamburg-catholics.de/pr-preview/pr-40/sacraments</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
