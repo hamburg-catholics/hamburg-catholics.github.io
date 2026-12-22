@@ -1,21 +1,19 @@
 ---
 layout: default
 ---
-<div class="hero on-green">
-  <div class="wrap hero__page">
+<div class="on-dark">
+  <div class="wrap top top--page">
     <h1>{{ page.heading | default: page.title }}</h1>
     {% if page.intro %}<p class="lead">{{ page.intro }}</p>{% endif %}
-    {% if page.sections %}
-    <nav class="jump" aria-label="On this page">
-      {% for item in site.data[page.sections] %}<a href="#{{ item.id }}">{{ item.name }}</a>
-      {% endfor %}
-    </nav>
-    {% endif %}
   </div>
 </div>
 {% if page.show_notices %}{% include notices.html %}{% endif %}
 {% if page.sections %}
-<div class="wrap page-sections">{{ content }}</div>
+<nav class="wrap overview" aria-label="On this page">
+  <h2>{{ page.overview | default: "On this page" }}</h2>
+  {% include glance.html data=page.sections base="" %}
+</nav>
+<div class="wrap entries">{{ content }}</div>
 {% else %}
 <div class="wrap page-body">{{ content }}</div>
 {% endif %}

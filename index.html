@@ -3,35 +3,53 @@ layout: default
 seo_title: English Catholic Mass in Hamburg
 description: Catholic Mass in English every Sunday at 12 noon at St. Elisabeth Church, Oberstraße 67, Hamburg. Confession, sacraments and children's catechism in English.
 ---
-<section class="hero on-green">
-  <div class="wrap hero__home">
-    <h1>English Catholic Mass in Hamburg, Sundays at 12 noon</h1>
-    <div class="hero__side">
-      <p class="lead">St. Elisabeth Church<br>Oberstraße 67, 20149 Hamburg</p>
-      <div class="buttons">
-        <a class="button" href="https://www.google.com/maps/search/?api=1&amp;query=Kath.+Kirchengemeinde+St.+Elisabeth+Hamburg">Get directions</a>
-        <a class="button button--outline" href="{{ '/events' | relative_url }}">See all events</a>
-      </div>
+<section class="on-dark">
+  <div class="wrap top top--home">
+    <h1>The <span class="nowrap">English-speaking</span> Catholic community in Hamburg</h1>
+    <div class="top__side">
+      <p class="lead"><strong>Mass every Sunday, 12:00 noon</strong><br>St. Elisabeth Church<br>Oberstraße 67, 20149 Hamburg</p>
+      <a class="button" href="https://www.google.com/maps/search/?api=1&amp;query=Kath.+Kirchengemeinde+St.+Elisabeth+Hamburg">Get directions</a>
     </div>
   </div>
 </section>
 
-{% include notices.html %}
+{% include church-year.html %}
 
-<section class="wrap section split split--timetable">
-  <div class="stack">
-    <h2>Your Sunday at St.&nbsp;Elisabeth</h2>
-    <p>Come for Mass, or make a morning of it. Here is what happens around the church and Parish Hall.</p>
+<section class="wrap section columns">
+  <div>
+    {% if site.data.notices.size > 0 %}
+    <div class="week" data-notices>
+      <h2>This week</h2>
+      {% for notice in site.data.notices %}
+      <p class="week__item" data-expires="{{ notice.expires }}"><strong>{{ notice.title }}:</strong><br>{{ notice.text }}</p>
+      {% endfor %}
+    </div>
+    {% endif %}
+    <div class="sundays">
+      <h2>Sundays</h2>
+      <ul class="plain-list">
+        {% for item in site.data.sunday %}
+        <li><strong>{{ item.name }}</strong><br>{% if item.time == "After" %}After Mass{% else %}{{ item.time }}{% endif %}, {{ item.when | replace: 'Every', 'every' | replace: 'Last', 'last' | replace: 'Once', 'once' }}. {{ item.details }}.</li>
+        {% endfor %}
+      </ul>
+      <a class="sundays__more" href="{{ '/events' | relative_url }}">See the full calendar</a>
+    </div>
   </div>
-  {% include sunday.html %}
-</section>
-
-<section class="wrap section split split--even">
-  <img src="{{ '/assets/images/altar-st-elisabeth.jpg' | relative_url }}" width="1086" height="869" loading="lazy" alt="The altar, seven-branched candlestick and bronze reliefs at St. Elisabeth Church in Hamburg">
   <div class="stack">
     <h2>Welcome!</h2>
-    <p>We are a vibrant community of English-speaking Catholics from across the globe. Whether you are moving to Hamburg permanently, on a temporary assignment, or just passing through the city as a traveler, you are welcome to celebrate mass with us in English.</p>
+    <p class="welcome">We are a vibrant community of English-speaking Catholics from across the globe. Whether you are moving to Hamburg permanently, on a temporary assignment, or just passing through the city as a traveler, you are welcome to celebrate mass with us in English.</p>
+    <img class="photo" src="{{ '/assets/images/altar-st-elisabeth.jpg' | relative_url }}" width="1086" height="869" loading="lazy" alt="The altar, seven-branched candlestick and bronze reliefs at St. Elisabeth Church in Hamburg">
     <p>To stay up to date on activities and opportunities, please subscribe to our <a href="{{ '/newsletter' | relative_url }}">monthly email newsletter</a>.</p>
+  </div>
+  <div class="stack" id="our-pastor">
+    <h2>Our Pastor, Fr.&nbsp;Germain</h2>
+    <img class="portrait" src="{{ '/assets/images/fr_germain_gouen.jpg' | relative_url }}" width="600" height="799" loading="lazy" alt="Fr. Germain, pastor of the English-speaking Catholic community in Hamburg">
+    <p>Fr. Germain hails from Cameroon. Before coming to us, he was based in Husum as part of the regional ministry team for Northern Schleswig-Holstein. He served as a tourism chaplain along the North Sea coast, offering pastoral care and services to seasonal travelers and holiday-makers visiting the area. We are delighted that the continued flourishing of his pastoral calling will happen with us.</p>
+    <dl class="facts">
+      <div><dt>Email</dt><dd><a href="mailto:germain.gouen@erzbistum-hamburg.de">germain.gouen@erzbistum-hamburg.de</a></dd></div>
+      <div><dt>Office hours</dt><dd>Wednesdays and Thursdays, 10:00 am–4:00 pm (in the office at St. Elisabeth)</dd></div>
+      <div><dt>Sunday confession</dt><dd>10:30 am–11:30 am</dd></div>
+    </dl>
   </div>
 </section>
 
@@ -48,36 +66,20 @@ description: Catholic Mass in English every Sunday at 12 noon at St. Elisabeth C
 
 <section class="wrap section stack stack--wide">
   <h2>Sacraments in English</h2>
-  <ul class="rows">
-    {% for item in site.data.sacraments %}{% unless item.id == 'sacramental-documents' %}
-    <li><a href="{{ '/sacraments' | relative_url }}#{{ item.id }}"><strong>{{ item.name }}</strong><span>{{ item.summary }}</span></a></li>
-    {% endunless %}{% endfor %}
-  </ul>
+  {% assign sacraments_url = '/sacraments' | relative_url %}
+  {% include glance.html data="sacraments" base=sacraments_url %}
 </section>
 
 <section class="wrap section stack stack--wide">
-  <h2>Get involved</h2>
-  <ul class="cards">
+  <h2>Ministries</h2>
+  <ul class="directory">
     {% for item in site.data.ministries %}
-    <li><a href="{{ '/ministries' | relative_url }}#{{ item.id }}">{{ item.name }}</a><p>{{ item.summary }}</p></li>
+    <li><a href="{{ '/ministries' | relative_url }}#{{ item.id }}"><strong>{{ item.name }}</strong><br>{{ item.summary }}</a></li>
     {% endfor %}
   </ul>
 </section>
 
-<section class="wrap section split split--even" id="our-pastor">
-  <img class="portrait" src="{{ '/assets/images/fr_germain_gouen.jpg' | relative_url }}" width="600" height="799" loading="lazy" alt="Fr. Germain, pastor of the English-speaking Catholic community in Hamburg">
-  <div class="stack">
-    <h2>Our Pastor, Fr.&nbsp;Germain</h2>
-    <p>Fr. Germain hails from Cameroon. Before coming to us, he was based in Husum as part of the regional ministry team for Northern Schleswig-Holstein. He served as a tourism chaplain along the North Sea coast, offering pastoral care and services to seasonal travelers and holiday-makers visiting the area. We are delighted that the continued flourishing of his pastoral calling will happen with us.</p>
-    <dl class="facts">
-      <div><dt>Email</dt><dd><a href="mailto:germain.gouen@erzbistum-hamburg.de">germain.gouen@erzbistum-hamburg.de</a></dd></div>
-      <div><dt>Office hours</dt><dd>Wednesdays and Thursdays, 10:00 am–4:00 pm (in the office at St. Elisabeth)</dd></div>
-      <div><dt>Sunday confession</dt><dd>10:30 am–11:30 am</dd></div>
-    </dl>
-  </div>
-</section>
-
-<section class="band section">
+<section class="band on-dark">
   <div class="wrap split split--even split--end">
     <div class="stack">
       <h2>Monthly newsletter</h2>
