@@ -1,0 +1,26 @@
+---
+layout: page
+title: Sacraments
+heading: Sacraments in English
+seo_title: Catholic Sacraments in English in Hamburg
+description: Baptism, confession, First Communion, confirmation, marriage and anointing of the sick in English at St. Elisabeth, Hamburg. Who to contact, and how far ahead.
+intro: All Sacraments are available to parishioners in English.
+sections: sacraments
+permalink: /sacraments
+---
+{% for item in site.data.sacraments %}
+<section class="entry" id="{{ item.id }}">
+  <div class="stack">
+    <h2>{{ item.name }}</h2>
+    <dl class="facts">
+      <div><dt>Contact</dt><dd><strong>{{ item.contact }}</strong></dd></div>
+      <div><dt>{{ item.label }}</dt><dd><strong>{{ item.summary }}</strong></dd></div>
+    </dl>
+    {% if item.id == 'eucharist' %}<img src="{{ '/assets/images/sacraments.jpg' | relative_url }}" width="200" height="307" loading="lazy" alt="Holy Communion">{% endif %}
+  </div>
+  <div class="prose">
+    {{ item.text | markdownify }}
+    {% if item.button %}<p><a class="button" href="mailto:{{ item.email }}">{{ item.button }}</a></p>{% endif %}
+  </div>
+</section>
+{% endfor %}

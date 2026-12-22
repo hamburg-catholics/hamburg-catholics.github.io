@@ -1,0 +1,78 @@
+# The sacraments, shown in full on /sacraments and as a short list on the homepage.
+# "text" is Markdown.
+- name: Baptism
+  id: baptism
+  contact: Parish office
+  label: When
+  summary: At least 6 weeks ahead
+  button: Email the parish office
+  email: pfarrei@heiliggeist.org
+  text: |
+    Baptism for infants/children usually takes place during Sunday mass.
+    For infant/child baptism, please contact the St. Elisabeth parish office at 040 696 3838 70 or [pfarrei@heiliggeist.org](mailto:pfarrei@heiliggeist.org).
+    Please make contact at least 6 weeks before you would like the baptism to take place.
+    After you have contacted the parish office and signed the registration form, Fr. Germain will contact you to discuss and plan the baptism.
+
+    Baptism for adults is possible through the Rite of Christian Initiation of Adults (RCIA).
+    If you are interested in joining the church as an adult, please contact Fr. Germain after Mass.
+- name: Confession
+  id: confession
+  contact: Fr. Germain
+  label: When
+  summary: Sundays, 10:30–11:30 am
+  text: |
+    Confession is available every Sunday from 10:30 am to 11:30 am.
+- name: Eucharist
+  id: eucharist
+  contact: Mario Stallone
+  label: When
+  summary: Ask about the next classes
+  button: Ask about First Communion
+  email: catechism@hamburg-catholics.de
+  text: |
+    Children or adults who are interested in being prepared for first holy communion should contact Mario Stallone at [catechism@hamburg-catholics.de](mailto:catechism@hamburg-catholics.de) to find out about when the next round of classes will take place.
+
+    If you or a family member cannot attend Mass and would like to have the Eucharist brought to your home, please contact Fr. Germain at [germain.gouen@erzbistum-hamburg.de](mailto:germain.gouen@erzbistum-hamburg.de).
+- name: Confirmation
+  id: confirmation
+  contact: Sandra de Menezes
+  label: When
+  summary: Ask about the next classes
+  button: Ask about Confirmation
+  email: confirmation@hamburg-catholics.de
+  text: |
+    Children or adults who are interested in being prepared for confirmation should contact Sandra de Menezes at [confirmation@hamburg-catholics.de](mailto:confirmation@hamburg-catholics.de) to find out about when the next round of classes will take place.
+- name: Marriage
+  id: marriage
+  contact: Parish office
+  label: When
+  summary: At least 6 months ahead
+  button: Email the parish office
+  email: pfarrei@heiliggeist.org
+  text: |
+    Couples who are interested in being prepared for marriage and/or married at St. Elisabeth should contact the St. Elisabeth parish office at 040 696 3838 70 or [pfarrei@heiliggeist.org](mailto:pfarrei@heiliggeist.org).
+    Please make contact at least 6 months before your expected wedding date.
+    Fr. Germain will contact you to discuss and plan the wedding after you have successfully registered through the secretary.
+- name: Anointing of the sick
+  id: anointing-of-the-sick
+  contact: Fr. Germain
+  label: Where
+  summary: At church, in hospital or at home
+  button: Email Fr. Germain
+  email: germain.gouen@erzbistum-hamburg.de
+  text: |
+    Anointing of the sick is available to parishioners who are nearing the end of their life, struggling with chronic illness, or coping with extreme emotional illness.
+    To request to be anointed at the parish, at the hospital, or in your home, please contact Fr. Germain at [germain.gouen@erzbistum-hamburg.de](mailto:germain.gouen@erzbistum-hamburg.de).
+- name: Sacramental Documents
+  id: sacramental-documents
+  contact: Parish office
+  label: Covers
+  summary: Certificates and Entlassschein
+  button: Email the parish office
+  email: pfarrei@heiliggeist.org
+  text: |
+    If you would like a copy of a certificate for a sacrament that has taken place in the past, please contact the St. Elisabeth parish office at 040 696 3838 70 or [pfarrei@heiliggeist.org](mailto:pfarrei@heiliggeist.org).
+
+    If you are a parishioner who will receive a sacrament at another parish, you will be asked to provide a "Entlassschein" or Dimissoriale (certificate that allows you to do the sacrament at another parish).
+    To get this certificate, please contact the St. Elisabeth parish office at 040 696 3838 70 or [pfarrei@heiliggeist.org](mailto:pfarrei@heiliggeist.org).
+    The letter will be sent directly to the church where the sacrament will take place, and a copy will be sent to you for your records.
