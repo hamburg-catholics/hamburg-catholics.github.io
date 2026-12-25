@@ -31,7 +31,7 @@ jobs:
         if: github.event.action != 'closed'
         run: |
           bundle install
-          bundle exec jekyll build
+          bundle exec jekyll build --config _config.yml,_config.preview.yml --baseurl "/pr-preview/pr-${{ github.event.number }}"
 
       # Deploy preview
       - name: Deploy preview

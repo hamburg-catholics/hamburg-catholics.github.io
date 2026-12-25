@@ -1,0 +1,54 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CatholicChurch",
+      "@id": "{{ site.url }}/#church",
+      "name": "St. Elisabeth Church, Hamburg",
+      "alternateName": "Kath. Kirchengemeinde St. Elisabeth Hamburg",
+      "url": "https://heiliggeist.org/st-elisabeth/",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Oberstraße 67",
+        "postalCode": "20149",
+        "addressLocality": "Hamburg",
+        "addressCountry": "DE"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "{{ site.url }}/#community",
+      "name": {{ site.title | jsonify }},
+      "alternateName": {{ site.short_title | jsonify }},
+      "url": "{{ site.url }}/",
+      "email": {{ site.email | jsonify }},
+      "sameAs": ["https://www.facebook.com/{{ site.facebook_username }}"],
+      "location": { "@id": "{{ site.url }}/#church" }
+    },
+    {
+      "@type": "WebSite",
+      "name": {{ site.short_title | jsonify }},
+      "alternateName": {{ site.title | jsonify }},
+      "url": "{{ site.url }}/",
+      "inLanguage": "en",
+      "publisher": { "@id": "{{ site.url }}/#community" }
+    },
+    {
+      "@type": "Event",
+      "name": "Catholic Mass in English",
+      "inLanguage": "en",
+      "isAccessibleForFree": true,
+      "location": { "@id": "{{ site.url }}/#church" },
+      "organizer": { "@id": "{{ site.url }}/#community" },
+      "eventSchedule": {
+        "@type": "Schedule",
+        "repeatFrequency": "P1W",
+        "byDay": "https://schema.org/Sunday",
+        "startTime": "12:00:00",
+        "scheduleTimezone": "Europe/Berlin"
+      }
+    }
+  ]
+}
+</script>

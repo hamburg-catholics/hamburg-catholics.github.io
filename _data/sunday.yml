@@ -1,0 +1,27 @@
+# The Sunday timetable shown on the homepage and the Events page.
+# Set highlight: true on the one entry that should stand out.
+- time: "10:30"
+  name: Confession
+  details: With Fr. Germain, until 11:30 am
+  when: Every Sunday
+- time: "10:30"
+  name: Children’s Catechism
+  details: Ages 8 to 15, Parish Hall, until 11:30 am
+  when: 1st and 3rd Sunday
+- time: "12:00"
+  name: Mass in English
+  details: St. Elisabeth Church
+  when: Every Sunday
+  highlight: true
+- time: "12:00"
+  name: Children’s Liturgy
+  details: During Mass, for children before First Communion
+  when: Last Sunday
+- time: After
+  name: Young Adults
+  details: 18 and older, Parish Hall, about an hour
+  when: 3rd Sunday
+- time: After
+  name: Coffee
+  details: For all parishioners
+  when: Once a month

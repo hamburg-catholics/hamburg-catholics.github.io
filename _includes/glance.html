@@ -1,0 +1,7 @@
+{% comment %}A ruled list of the entries in a data file. Parameters: data, base{% endcomment %}
+{% assign items = site.data[include.data] %}
+<ul class="glance{% unless items.first.contact %} glance--two{% endunless %}">
+  {% for item in items %}
+  <li><a href="{{ include.base }}#{{ item.id }}"><strong>{{ item.name }}</strong>{% if item.contact %}<span>{{ item.contact }}</span>{% endif %}<span>{{ item.summary }}</span></a></li>
+  {% endfor %}
+</ul>
