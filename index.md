@@ -8,6 +8,28 @@ background: 'assets/images/header.jpg'
   <p><strong>Christmas Day Mass:</strong> Friday, 25 December, at 12:00 noon at St. Elisabeth, Oberstraße 67.</p>
 </div>
 
+<section class="pastor-message" data-expires="2027-01-11" aria-labelledby="christmas-message">
+  <div class="pastor-message-header">
+    <img src="assets/images/fr_germain_gouen.jpg" alt="Fr. Germain">
+    <div>
+      <span class="pastor-message-label">Christmas 2026</span>
+      <h2 id="christmas-message">A Christmas message from our pastor</h2>
+    </div>
+  </div>
+  <div class="pastor-message-body" markdown="1">
+
+[Placeholder: greeting]
+
+[Placeholder: first paragraph of the pastor's message. This text only shows how a paragraph of about this length will look on the page, and it will be replaced with the pastor's own words.]
+
+[Placeholder: second paragraph of the pastor's message. The box grows with the text, so the message can be shorter or longer than this example.]
+
+[Placeholder: closing line]
+
+  </div>
+  <p class="pastor-message-signature">Fr. Germain</p>
+</section>
+
 ## Welcome!
 <img src="assets/images/home.jpg" alt="St. Elisabeth Church in Hamburg" style="width: 200px; float: right; margin: 0 0 20px 20px;">
 
