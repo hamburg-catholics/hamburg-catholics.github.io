@@ -9,7 +9,7 @@ background: 'assets/images/header.jpg'
 </div>
 
 <section class="pastor-message" data-expires="2027-01-11" aria-labelledby="christmas-message">
-  <img class="pastor-message-banner" src="assets/images/christmas_nativity.jpg" width="1384" height="808" alt="Nativity scene with the Child Jesus in the manger, Mary, Joseph, a shepherd and an angel holding a banner that reads Gloria">
+  <img class="img-fluid pastor-message-banner" src="assets/images/christmas_nativity.jpg" width="1384" height="808" alt="Nativity scene with the Child Jesus in the manger, Mary, Joseph, a shepherd and an angel holding a banner that reads Gloria">
   <div class="pastor-message-header">
     <img src="assets/images/fr_germain_gouen.jpg" alt="Fr. Germain">
     <div>
