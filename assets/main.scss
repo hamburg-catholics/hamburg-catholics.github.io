@@ -39,3 +39,78 @@
 .notice-callout p {
   margin: 0;
 }
+
+// Seasonal message from the pastor on the home page.
+// data-expires works here too (see above).
+.pastor-message {
+  background: #fbf3ef;
+  border-bottom: 5px solid #7a1f2b;
+  border-radius: 4px;
+  overflow: hidden;
+  padding: 0 32px 28px;
+  margin: 0 0 48px;
+
+  @media (max-width: 575px) {
+    padding: 0 20px 24px;
+  }
+}
+// Runs edge to edge across the top of the box.
+.pastor-message-banner {
+  display: block;
+  width: calc(100% + 64px);
+  max-width: none;
+  height: auto;
+  margin: 0 -32px 28px;
+
+  @media (max-width: 575px) {
+    width: calc(100% + 40px);
+    margin: 0 -20px 24px;
+  }
+}
+.pastor-message-header {
+  display: flex;
+  align-items: center;
+
+  img {
+    flex: none;
+    width: 96px;
+    height: 96px;
+    margin-right: 20px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: top;
+  }
+  h2 {
+    margin: 0;
+    font-size: 28px;
+  }
+  @media (max-width: 575px) {
+    img {
+      width: 72px;
+      height: 72px;
+      margin-right: 16px;
+    }
+    h2 {
+      font-size: 22px;
+    }
+  }
+}
+.pastor-message-label {
+  display: block;
+  margin-bottom: 4px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: #7a1f2b;
+}
+.pastor-message-body p {
+  margin: 20px 0;
+}
+.pastor-message-signature {
+  margin: 0;
+  font-family: 'Lora', 'Times New Roman', serif;
+  font-size: 24px;
+  font-style: italic;
+  color: #7a1f2b;
+}
