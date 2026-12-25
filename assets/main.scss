@@ -44,13 +44,27 @@
 // data-expires works here too (see above).
 .pastor-message {
   background: #fbf3ef;
-  border-top: 5px solid #7a1f2b;
+  border-bottom: 5px solid #7a1f2b;
   border-radius: 4px;
-  padding: 28px 32px;
+  overflow: hidden;
+  padding: 0 32px 28px;
   margin: 0 0 48px;
 
   @media (max-width: 575px) {
-    padding: 24px 20px;
+    padding: 0 20px 24px;
+  }
+}
+// Runs edge to edge across the top of the box.
+.pastor-message-banner {
+  display: block;
+  width: calc(100% + 64px);
+  max-width: none;
+  height: auto;
+  margin: 0 -32px 28px;
+
+  @media (max-width: 575px) {
+    width: calc(100% + 40px);
+    margin: 0 -20px 24px;
   }
 }
 .pastor-message-header {

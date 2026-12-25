@@ -9,6 +9,7 @@ background: 'assets/images/header.jpg'
 </div>
 
 <section class="pastor-message" data-expires="2027-01-11" aria-labelledby="christmas-message">
+  <img class="pastor-message-banner" src="assets/images/christmas_nativity.jpg" width="1384" height="808" alt="Nativity scene with the Child Jesus in the manger, Mary, Joseph, a shepherd and an angel holding a banner that reads Gloria">
   <div class="pastor-message-header">
     <img src="assets/images/fr_germain_gouen.jpg" alt="Fr. Germain">
     <div>
@@ -18,16 +19,16 @@ background: 'assets/images/header.jpg'
   </div>
   <div class="pastor-message-body" markdown="1">
 
-[Placeholder: greeting]
+Let the light of His love rise within us; let it penetrate to the very depths of our souls. At Christmas, may the sight of Jesus Christ transform us; may the light of His love shine within us, and through us, may it illuminate the darkness of this world!
 
-[Placeholder: first paragraph of the pastor's message. This text only shows how a paragraph of about this length will look on the page, and it will be replaced with the pastor's own words.]
+Dear brothers and sisters, this is my Christmas wish for you and for all people across the world: that the light of God’s merciful love may shine within us, continually helping us to become truly human.
 
-[Placeholder: second paragraph of the pastor's message. The box grows with the text, so the message can be shorter or longer than this example.]
+Merry Christmas! Peace on earth! And God’s blessings in the New Year!
 
-[Placeholder: closing line]
+With warm regards,
 
   </div>
-  <p class="pastor-message-signature">Fr. Germain</p>
+  <p class="pastor-message-signature">Fr. Germain Gouèn</p>
 </section>
 
 ## Welcome!
