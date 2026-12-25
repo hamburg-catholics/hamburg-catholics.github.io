@@ -1,34 +1,23 @@
 ---
 layout: default
 ---
-
-<!-- Page Header -->
-{% if page.background %}
-<header class="masthead" style="background-image: url('{{ page.background | prepend: site.baseurl | replace: '//', '/' }}')">
-  {% else %}
-  <header class="masthead">
-    {% endif %}
-    <div class="overlay"></div>
-    <div class="container">
-      <div class="row">
-        <div class="col-lg-8 col-md-10 mx-auto">
-          <div class="page-heading">
-            <h2>{{ page.title }}</h2>
-            {% if page.description %}
-            <span class="subheading">{{ page.description }}</span>
-            {% endif %}
-          </div>
-        </div>
-      </div>
-    </div>
-  </header>
-
-  <div class="container">
-    <div class="row">
-      <div class="col-lg-8 col-md-8 mx-auto">
-
-        {{ content }}
-
-      </div>
-    </div>
+<div class="on-dark">
+  <img class="relief relief--page" src="{{ '/assets/images/altarpiece.jpg' | relative_url }}" width="1800" height="375" fetchpriority="high" alt="">
+  <div class="wrap page-top">
+    <h1>{{ page.heading | default: page.title }}</h1>
+    {% if page.intro %}<p class="lead">{{ page.intro }}</p>{% endif %}
   </div>
+</div>
+{% if page.show_notices %}{% include notices.html %}{% endif %}
+{% if page.sections %}
+<div class="wrap guide">
+  <nav class="guide__nav" aria-label="On this page">
+    <p>On this page</p>
+    {% for item in site.data[page.sections] %}<a href="#{{ item.id }}">{{ item.name }}</a>
+    {% endfor %}
+  </nav>
+  <div class="guide__main">{{ content }}</div>
+</div>
+{% else %}
+<div class="wrap page-body">{{ content }}</div>
+{% endif %}

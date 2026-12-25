@@ -1,0 +1,8 @@
+{% comment %}
+Loads a Google map or calendar only after the visitor asks for it.
+Parameters: src, title, label (button text), service, class (optional)
+{% endcomment %}
+<div class="embed{% if include.class %} {{ include.class }}{% endif %}">
+  <button class="button button--dark" type="button" data-embed="{{ include.src }}" data-title="{{ include.title }}" hidden>{{ include.label }}</button>
+  <p class="embed__note" hidden>This loads content from {{ include.service }}, which receives your IP address.</p>
+</div>

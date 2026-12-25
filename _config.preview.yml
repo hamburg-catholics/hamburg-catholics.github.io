@@ -1,0 +1,7 @@
+# Extra settings for pull request previews only (see .github/workflows/preview.yml).
+# "preview" marks every page noindex, so search engines ignore previews.
+preview: true
+
+# Don't copy older previews into a new preview.
+exclude:
+  - pr-preview
