@@ -1,0 +1,6 @@
+# Notices shown in the yellow bar at the top of the homepage and Events page.
+# A notice disappears by itself on the "expires" date (YYYY-MM-DD).
+# To show no notices, delete the entries and leave only: []
+- title: Christmas Day Mass
+  text: Friday, 25 December, at 12:00 noon at St. Elisabeth, Oberstraße 67.
+  expires: "2026-12-26"
