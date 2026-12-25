@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://hamburg-catholics.de/pr-preview/pr-40/sitemap.xml
