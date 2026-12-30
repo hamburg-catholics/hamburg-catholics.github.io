@@ -2,17 +2,17 @@
   <div class="wrap site-footer__grid">
     <div>
       <p class="site-footer__name">{{ site.title | escape }}</p>
-      <address>Kath. Kirchengemeinde St. Elisabeth<br>Oberstraße 67, 20149 Hamburg</address>
+      <address class="with-icon">{% include icon.html name="map-pin" %}<span>Kath. Kirchengemeinde St. Elisabeth<br>Oberstraße 67, 20149 Hamburg</span></address>
     </div>
     <div class="site-footer__links">
-      <a href="mailto:{{ site.email }}">Email the community</a>
-      <a href="https://www.facebook.com/{{ site.facebook_username }}">Facebook page</a>
-      <a href="https://www.facebook.com/groups/{{ site.facebook_username }}">Facebook group</a>
+      <a href="mailto:{{ site.email }}">{% include icon.html name="mail" %}Email the community</a>
+      <a href="https://www.facebook.com/{{ site.facebook_username }}">{% include icon.html name="facebook" %}Facebook page</a>
+      <a href="https://www.facebook.com/groups/{{ site.facebook_username }}">{% include icon.html name="users" %}Facebook group</a>
     </div>
     <div class="site-footer__links">
-      <a href="https://heiliggeist.org/st-elisabeth/">St. Elisabeth parish church</a>
-      <a href="{{ '/newsletter' | relative_url }}">Monthly newsletter</a>
-      <a href="{{ '/resources' | relative_url }}">Resources</a>
+      <a href="https://heiliggeist.org/st-elisabeth/">{% include icon.html name="church" %}St. Elisabeth parish church</a>
+      <a href="{{ '/newsletter' | relative_url }}">{% include icon.html name="newspaper" %}Monthly newsletter</a>
+      <a href="{{ '/resources' | relative_url }}">{% include icon.html name="book-open" %}Resources</a>
     </div>
   </div>
 </footer>

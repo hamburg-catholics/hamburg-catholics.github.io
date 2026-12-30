@@ -1,0 +1,4 @@
+{%- comment -%}
+A decorative icon from assets/icons.svg. Parameters: name, badge (true puts it on a tinted square)
+{%- endcomment -%}
+{%- if include.badge -%}<span class="badge">{%- endif -%}<svg class="icon" aria-hidden="true"><use href="{{ '/assets/icons.svg' | relative_url }}#{{ include.name }}"></use></svg>{%- if include.badge -%}</span>{%- endif -%}

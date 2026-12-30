@@ -2,6 +2,6 @@
 {% assign items = site.data[include.data] %}
 <ul class="glance{% unless items.first.contact %} glance--two{% endunless %}">
   {% for item in items %}
-  <li><a href="{{ include.base }}#{{ item.id }}"><strong>{{ item.name }}</strong>{% if item.contact %}<span>{{ item.contact }}</span>{% endif %}<span>{{ item.summary }}</span></a></li>
+  <li><a href="{{ include.base }}#{{ item.id }}">{% include icon.html name=item.icon badge=true %}<strong>{{ item.name }}</strong>{% if item.contact %}<span>{{ item.contact }}</span>{% endif %}<span>{{ item.summary }}</span></a></li>
   {% endfor %}
 </ul>
