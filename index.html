@@ -43,7 +43,7 @@ description: Catholic Mass in English every Sunday at 12 noon at St. Elisabeth C
       <h2>Sundays</h2>
       <ul class="plain-list">
         {% for item in site.data.sunday %}
-        <li class="with-icon">{% include icon.html name=item.icon badge=true %}<span><strong>{{ item.name }}</strong><br>{% if item.time == "After" %}After Mass{% else %}{{ item.time }}{% endif %}, {{ item.when | replace: 'Every', 'every' | replace: 'Last', 'last' | replace: 'Once', 'once' }}. {{ item.details }}.</span></li>
+        <li class="with-icon">{% include icon.html name=item.icon badge=true %}<span><strong>{{ item.name }}</strong><br>{{ item.sentence }}</span></li>
         {% endfor %}
       </ul>
       <a class="sundays__more" href="{{ '/events' | relative_url }}">{% include icon.html name="calendar" %}See the full calendar</a>

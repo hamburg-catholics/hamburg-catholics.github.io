@@ -28,7 +28,7 @@
 - name: Children’s Catechism
   icon: graduation-cap
   id: childrens-catechism
-  summary: Ages 8 to 15, every 1st and 3rd Sunday.
+  summary: Every 1st and 3rd Sunday from 10:30 to 11:30am. (Ages 8 to 15)
   email: catechism@hamburg-catholics.de
   text: |
     Catechism classes are available for kids between 8 and 15 years old every 1st and 3rd Sunday from 10:30 am - 11:30 am in the Parish Hall.
@@ -45,7 +45,7 @@
 - name: Young Adults
   icon: users
   id: young-adults
-  summary: 18 and older, every third Sunday after Mass.
+  summary: Every 3rd Sunday after Mass. (18 and older)
   email: young-adults@hamburg-catholics.de
   text: |
     We have a Young Adults group for anyone 18 and older who share our faith, study the Bible, worship, and pray.
