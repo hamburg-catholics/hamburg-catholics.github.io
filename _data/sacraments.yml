@@ -22,9 +22,13 @@
   id: confession
   contact: Fr. Germain
   label: When
-  summary: Sundays, 10:30–11:30 am
+  button: Email Fr. Germain
+  email: germain.gouen@erzbistum-hamburg.de
+  summary: Sundays, 11:15–11:45 am
   text: |
-    Confession is available every Sunday from 10:30 am to 11:30 am.
+    Confession is available in the church every Sunday before Mass. Fr. Germain starts between 11:00 and 11:15 am and finishes at 11:45 am.
+
+    You can also see Fr. Germain in his office on Wednesdays, by appointment. To arrange a time, please email [germain.gouen@erzbistum-hamburg.de](mailto:germain.gouen@erzbistum-hamburg.de).
 - name: Eucharist
   icon: wheat
   id: eucharist

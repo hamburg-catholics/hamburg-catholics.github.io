@@ -13,7 +13,10 @@
   summary: Two choirs lead the singing on alternating Sundays.
   text: |
     Our community has two instrumental choirs which lead the singing during mass on alternating Sundays.
-    If you are interested in joining, please approach one of the choir leaders after mass.
+    If you are interested in joining, please approach one of the choir leaders after mass, or call them:
+
+    * Music Group I: Terry Fuercho, [040&nbsp;220&nbsp;56&nbsp;24](tel:+49402205624)
+    * Music Group II: Edwin Arano, [040&nbsp;325&nbsp;169&nbsp;00](tel:+494032516900)
 - name: Hospitality
   icon: coffee
   id: hospitality
@@ -22,14 +25,6 @@
   text: |
     The Hospitality team strives to create a welcoming atmosphere for visitors and new parishioners, and organizes our monthly after-mass coffee event for all parishioners.
     If you’re interested in helping improve the hospitality of our parish, please contact [hospitality@hamburg-catholics.de](mailto:hospitality@hamburg-catholics.de).
-- name: Children’s Liturgy
-  icon: shapes
-  id: childrens-liturgy
-  summary: During Mass, last Sunday of the month.
-  text: |
-    A special Children’s Liturgy during mass is available every month on the last Sunday of the month.
-    All children who have not received their First Holy Communion can participate; just seat them in the first two rows of the church, and they’ll leave after the procession with the teachers.
-    The children are taken to the Parish Hall to hear that day’s liturgy in a fun and enjoyable manner, usually including some fun activities.
 - name: Children’s Catechism
   icon: graduation-cap
   id: childrens-catechism
