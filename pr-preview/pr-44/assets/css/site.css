@@ -194,6 +194,8 @@ h2.with-icon { align-items: center; }
 .site-footer address { font-style: normal; }
 .site-footer__links { display: grid; align-content: start; justify-items: start; }
 .site-footer__links a { display: inline-flex; align-items: center; gap: 10px; padding: 10px 0; }
+.site-footer__legal { display: flex; flex-wrap: wrap; column-gap: 24px; margin-top: 12px; }
+.site-footer__legal a { display: inline-block; padding: 10px 0; }
 .site-footer .icon { color: #8fc7c0; }
 
 @media (min-width: 860px) {
