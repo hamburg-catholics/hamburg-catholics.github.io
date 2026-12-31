@@ -26,6 +26,12 @@ jobs:
           ruby-version: '3.2'
           bundler-cache: true
 
+      # Older previews are stored in this repository, so a build would copy them
+      # all into the new preview. A preview doesn't need CNAME either.
+      - name: Leave out older previews
+        if: github.event.action != 'closed'
+        run: rm -rf pr-preview CNAME
+
       # Install gems and build
       - name: Install and Build
         if: github.event.action != 'closed'
@@ -40,3 +46,27 @@ jobs:
           source-dir: ./_site
           preview-branch: master
           qr-code: true
+
+      # When a pull request is merged or closed, the step above empties its
+      # preview but always leaves CNAME files behind. Delete the whole folder.
+      - name: Delete the closed preview
+        if: github.event.action == 'closed'
+        env:
+          FOLDER: pr-preview/pr-${{ github.event.number }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for attempt in 1 2 3; do
+            git fetch --depth=1 origin master
+            git checkout --force --detach FETCH_HEAD
+            if [ ! -e "$FOLDER" ]; then
+              echo "$FOLDER is gone."
+              exit 0
+            fi
+            git rm -r --quiet "$FOLDER"
+            git commit --quiet -m "Delete preview folder for PR ${{ github.event.number }}"
+            if git push origin HEAD:master; then
+              exit 0
+            fi
+          done
+          exit 1
