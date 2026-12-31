@@ -18,9 +18,8 @@ short_title: Hamburg Catholics
 email: st-elisabeth@hamburg-catholics.de
 facebook_username: hescc
 description: >- # this means to ignore newlines until "baseurl:"
-  Kath. Kirchengemeinde St. Elisabeth Hamburg
-  Oberstraße 67
-  20149 Hamburg
+  English-speaking Catholic community in Hamburg, with Mass in English every Sunday
+  at 12:00 noon at St. Elisabeth Church, Oberstraße 67, 20149 Hamburg.
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://hamburg-catholics.de" # the base hostname & protocol, used for canonical links, the sitemap and link previews
 #facebook_username:  jekyll

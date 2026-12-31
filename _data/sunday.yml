@@ -6,13 +6,13 @@
   name: Children’s Catechism
   sentence: Every 1st and 3rd Sunday from 10:30 to 11:30am at the Parish Hall. (Ages 8 to 15)
   icon: graduation-cap
-  details: Ages 8 to 15, Parish Hall, until 11:30 am
+  details: Ages 8 to 15, Parish Hall, until 11:30am
   when: 1st and 3rd Sunday
 - time: "11:15"
   name: Confession
   sentence: Every Sunday from 11:15 to 11:45am in the church, with Fr. Germain.
   icon: heart-handshake
-  details: With Fr. Germain in the church, until 11:45 am
+  details: With Fr. Germain in the church, until 11:45am
   when: Every Sunday
 - time: "12:00"
   name: Mass in English

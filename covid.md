@@ -1,11 +1,15 @@
 ---
 layout: page
 title: COVID-19 Regulations
+description: Archived COVID-19 rules for Mass in English at St. Elisabeth, Hamburg, from 2021 and 2022. These rules no longer apply.
+noindex: true
 permalink: /covid
 ---
 
-## Current COVID-19 Regulations
-<br/>
+**This page is an archive.** These rules date from December 2021 to April 2022 and no longer apply. For Mass times, please see the [homepage]({{ '/' | relative_url }}).
+
+## COVID-19 Regulations, 2021 to 2022
+
 * Starting December 5, 2021, a **"3G"** proof = "geimpft,
 genesen, getestet", proof of full vaccination protection, recovery or a negative test result is required for access in the church and in the inner area of the parish hall and parish office.
 * PoC-Antigentest should not be older than 24 hours &amp; PCR-Test, not older than 48 hours. 
