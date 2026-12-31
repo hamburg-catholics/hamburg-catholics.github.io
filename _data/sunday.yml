@@ -29,7 +29,7 @@
   when: 3rd Sunday
 - time: After
   name: Coffee
-  sentence: Once a month after Mass, for all parishioners.
+  sentence: Every 4th Sunday after Mass at the Parish Hall, for all parishioners.
   icon: coffee
-  details: For all parishioners
-  when: Once a month
+  details: Parish Hall, for all parishioners
+  when: 4th Sunday
