@@ -16,17 +16,28 @@ description: Catholic Mass in English every Sunday at 12 noon at St. Elisabeth C
 
 {% include church-year.html %}
 
-<section class="wrap section message" data-expires="2027-01-11" aria-labelledby="christmas-message">
-  <img class="message__photo" src="{{ '/assets/images/christmas_nativity.jpg' | relative_url }}" width="1384" height="808" alt="Nativity scene with the Child Jesus in the manger, Mary, Joseph, a shepherd and an angel holding a banner that reads Gloria">
-  <div class="stack">
-    <p class="message__date">Christmas 2026</p>
-    <h2 id="christmas-message">A Christmas message from our pastor</h2>
-    <p>Let the light of His love rise within us; let it penetrate to the very depths of our souls. At Christmas, may the sight of Jesus Christ transform us; may the light of His love shine within us, and through us, may it illuminate the darkness of this world!</p>
-    <p>Dear brothers and sisters, this is my Christmas wish for you and for all people across the world: that the light of God’s merciful love may shine within us, continually helping us to become truly human.</p>
-    <p>Merry Christmas! Peace on earth! And God’s blessings in the New Year!</p>
-    <p>With warm regards,</p>
-    <p class="message__sign">Fr. Germain Gouèn</p>
-  </div>
+<section class="wrap section" data-expires="2027-01-11" aria-labelledby="christmas-message">
+  <!-- To show the message open when the page loads, change <details class="message"> to <details class="message" open>. -->
+  <details class="message">
+    <summary>
+      <img class="message__thumb" src="{{ '/assets/images/christmas_nativity.jpg' | relative_url }}" width="1384" height="808" alt="">
+      <span>
+        <span class="message__date">Christmas 2026</span>
+        <h2 id="christmas-message">A Christmas message from our pastor</h2>
+      </span>
+      <span class="message__toggle"><span class="message__read">Read</span><span class="message__close">Close</span>{% include icon.html name="chevron-down" %}</span>
+    </summary>
+    <div class="message__body">
+      <img class="message__photo" src="{{ '/assets/images/christmas_nativity.jpg' | relative_url }}" width="1384" height="808" loading="lazy" alt="Nativity scene with the Child Jesus in the manger, Mary, Joseph, a shepherd and an angel holding a banner that reads Gloria">
+      <div class="stack">
+        <p>Let the light of His love rise within us; let it penetrate to the very depths of our souls. At Christmas, may the sight of Jesus Christ transform us; may the light of His love shine within us, and through us, may it illuminate the darkness of this world!</p>
+        <p>Dear brothers and sisters, this is my Christmas wish for you and for all people across the world: that the light of God’s merciful love may shine within us, continually helping us to become truly human.</p>
+        <p>Merry Christmas! Peace on earth! And God’s blessings in the New Year!</p>
+        <p>With warm regards,</p>
+        <p class="message__sign">Fr. Germain Gouèn</p>
+      </div>
+    </div>
+  </details>
 </section>
 
 <section class="wrap section columns">

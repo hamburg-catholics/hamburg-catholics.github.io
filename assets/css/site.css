@@ -150,8 +150,18 @@ h2.with-icon { align-items: center; }
 .band { margin-top: var(--gap); padding-block: 48px 52px; }
 
 /* Message from the pastor */
-.message { display: grid; gap: 24px 48px; align-items: center; }
-.message > * { min-width: 0; }
+.message { border-block: 1px solid var(--navy); }
+.message summary { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 24px; padding-block: 20px; cursor: pointer; list-style: none; }
+.message summary::-webkit-details-marker { display: none; }
+.message summary > span:not([class]) { flex: 1 1 200px; }
+.message__thumb { flex: none; width: 104px; height: 80px; border-radius: 8px; object-fit: cover; }
+.message__date { display: block; }
+.message__toggle { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 18px; border: 1px solid var(--navy); border-radius: 22px; color: var(--navy); font-weight: 600; }
+.message summary:hover .message__toggle { border-color: var(--green); color: var(--green); }
+.message[open] .message__toggle .icon { transform: rotate(180deg); }
+.message[open] .message__thumb, .message[open] .message__read, .message:not([open]) .message__close { display: none; }
+.message__body { display: grid; gap: 24px 48px; align-items: center; padding-block: 12px 40px; }
+.message__body > * { min-width: 0; }
 .message__photo { width: 100%; border-radius: 8px; }
 .message__date { color: var(--quiet); font-weight: 600; }
 .message__sign { color: var(--navy); font: 700 1.15rem var(--display); }
@@ -208,7 +218,7 @@ h2.with-icon { align-items: center; }
   .columns > :first-child { padding-left: 0; }
   .columns > :last-child { padding-right: 0; }
   .columns > * + * { border-left: 1px solid var(--navy); }
-  .message { grid-template-columns: 1fr 1.25fr; }
+  .message__body { grid-template-columns: 1fr 1.25fr; }
   .location { grid-template-columns: 200px 1fr; align-items: center; }
   .split--even { grid-template-columns: 1fr 1fr; }
   .glance a { grid-template-columns: 40px 1.2fr 1fr 1.2fr; column-gap: 24px; }
