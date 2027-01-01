@@ -45,14 +45,13 @@ document.querySelectorAll('[data-notices]').forEach(function (block) {
   });
   box.querySelector('.year__today').style.marginLeft = (churchYear.today - churchYear.start) / length * 100 + '%';
 
-  function format(date, options) {
-    options.timeZone = 'UTC';
-    return date.toLocaleDateString('en-GB', options);
-  }
+  // For example "Christmas season, until Sunday 10 January."
   var season = churchYear.seasons[churchYear.current];
-  var next = churchYear.seasons[churchYear.current + 1] || { name: 'Advent', start: churchYear.end };
+  var lastDay = new Date(season.end.getTime() - 86400000);
+  var names = { christmas: 'Christmas season', easter: 'Easter season', pentecost: 'Pentecost Sunday' };
   var strong = document.createElement('strong');
-  strong.textContent = format(churchYear.today, { day: 'numeric', month: 'long' }) + ', ' + season.name + '.';
-  box.querySelector('p').append(strong, ' ' + next.name + ' begins on ' + format(next.start, { weekday: 'long', day: 'numeric', month: 'long' }) + '.');
+  strong.textContent = names[season.id] || season.name;
+  var until = lastDay > season.start ? ', until ' + lastDay.toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'UTC' }) : '';
+  box.querySelector('p').append(strong, until + '.');
   box.hidden = false;
 })();
