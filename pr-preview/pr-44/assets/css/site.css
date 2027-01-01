@@ -128,7 +128,7 @@ h2.with-icon { align-items: center; }
 .sundays__more { display: inline-flex; align-items: center; gap: 8px; padding: 11px 0; font-weight: 600; }
 .welcome { font-size: 1.35rem; line-height: 1.45; }
 .photo { width: 100%; aspect-ratio: 5 / 4; object-fit: cover; }
-.portrait { width: 100%; aspect-ratio: 1; object-fit: cover; object-position: 50% 8%; }
+.portrait { width: 100%; aspect-ratio: 5 / 4; object-fit: cover; object-position: 50% 8%; }
 .facts { display: grid; gap: 14px; margin: 0; }
 .facts dt { font-weight: 700; }
 .facts .with-icon { gap: 8px; }
@@ -216,20 +216,11 @@ h2.with-icon { align-items: center; }
   .nav-phone { display: none; }
   .top--home { grid-template-columns: 1fr 380px; }
   .year__strip b { display: block; }
-  .columns { grid-template-columns: 1fr 1.08fr 1.22fr; gap: 0; }
+  .columns { grid-template-columns: 1fr 1.25fr 1fr; gap: 0; }
   .columns > * { padding-inline: 32px; }
   .columns > :first-child { padding-left: 0; }
   .columns > :last-child { padding-right: 0; }
   .columns > * + * { border-left: 1px solid var(--navy); }
-  /* The three columns end level: the list and the altar photo take up the spare height. */
-  .columns > *, .sundays, .sundays ul { display: flex; flex-direction: column; }
-  .sundays, .sundays ul, .sundays li { flex-grow: 1; }
-  .sundays h2 { font-size: 2rem; }
-  .sundays li { align-items: center; font-size: 1.06rem; }
-  .sundays__more { padding-bottom: 0; }
-  .columns .welcome { font-size: clamp(1.15rem, 2.1vw, 1.4rem); }
-  .columns .photo { flex: 1 0 200px; height: 0; aspect-ratio: auto; }
-  .columns .portrait { aspect-ratio: 3 / 2; object-position: 50% 4%; }
   .message__body { grid-template-columns: 1fr 1.25fr; }
   .location { grid-template-columns: 200px 1fr; align-items: center; }
   .split--even { grid-template-columns: 1fr 1fr; }
