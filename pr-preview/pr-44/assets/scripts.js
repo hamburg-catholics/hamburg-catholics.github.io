@@ -55,3 +55,31 @@ document.querySelectorAll('[data-notices]').forEach(function (block) {
   box.querySelector('p').append(strong, until + '.');
   box.hidden = false;
 })();
+
+// Open and close the message smoothly. Without this script it still opens and closes, just at once.
+document.querySelectorAll('.message').forEach(function (message) {
+  var panel = message.querySelector('.message__panel');
+  var animation = null;
+  if (!panel.animate) { return; }
+  message.querySelector('summary').addEventListener('click', function (event) {
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) { return; }
+    event.preventDefault();
+    var opening = !message.open || message.classList.contains('is-closing');
+    var from = message.open ? panel.offsetHeight : 0;
+    if (animation) { animation.cancel(); }
+    message.open = true;
+    message.classList.toggle('is-closing', !opening);
+    var full = panel.offsetHeight;
+    panel.style.overflow = 'hidden';
+    animation = panel.animate([
+      { height: from + 'px', opacity: from / full },
+      { height: (opening ? full : 0) + 'px', opacity: opening ? 1 : 0 }
+    ], { duration: 400, easing: 'ease' });
+    animation.onfinish = function () {
+      if (!opening) { message.open = false; }
+      message.classList.remove('is-closing');
+      panel.style.overflow = '';
+      animation = null;
+    };
+  });
+});

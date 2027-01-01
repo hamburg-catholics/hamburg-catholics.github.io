@@ -158,8 +158,11 @@ h2.with-icon { align-items: center; }
 .message__date { display: block; }
 .message__toggle { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 18px; border: 1px solid var(--navy); border-radius: 22px; color: var(--navy); font-weight: 600; }
 .message summary:hover .message__toggle { border-color: var(--green); color: var(--green); }
-.message[open] .message__toggle .icon { transform: rotate(180deg); }
-.message[open] .message__thumb, .message[open] .message__read, .message:not([open]) .message__close { display: none; }
+.message__toggle .icon { transition: transform 0.4s ease; }
+.message[open]:not(.is-closing) .message__toggle .icon { transform: rotate(180deg); }
+.message__label { display: grid; }
+.message__label > * { grid-area: 1 / 1; }
+.message[open]:not(.is-closing) .message__read, .message:not([open]) .message__close, .message.is-closing .message__close { visibility: hidden; }
 .message__body { display: grid; gap: 24px 48px; align-items: center; padding-block: 12px 40px; }
 .message__body > * { min-width: 0; }
 .message__photo { width: 100%; border-radius: 8px; }
