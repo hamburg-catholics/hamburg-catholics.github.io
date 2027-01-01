@@ -149,7 +149,7 @@ h2.with-icon { align-items: center; }
 .directory a:hover strong { text-decoration: underline; }
 .band { margin-top: var(--gap); padding-block: 48px 52px; }
 
-/* Message from the pastor */
+/* Message from the chaplain */
 .message { border-block: 1px solid var(--navy); }
 .message summary { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 24px; padding-block: 20px; cursor: pointer; list-style: none; }
 .message summary::-webkit-details-marker { display: none; }
