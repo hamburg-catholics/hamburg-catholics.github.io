@@ -79,22 +79,20 @@ description: Catholic Mass in English every Sunday at 12 noon at St. Elisabeth C
   </div>
 </section>
 
-<section class="wrap section" id="mass-time-and-location">
+<section class="wrap section stack" id="mass-time-and-location">
+  <h2>Mass Time and Location</h2>
+  <p>Mass is normally held in English at 12:00 noon every Sunday at St. Elisabeth Church at Oberstraße 67 in Hamburg.</p>
   <div class="location">
-    <img src="{{ '/assets/images/home.jpg' | relative_url }}" width="200" height="264" loading="lazy" alt="St. Elisabeth Church in Hamburg">
-    <div class="stack">
-      <h2>Mass Time and Location</h2>
-      <p>Mass is normally held in English at 12:00 noon every Sunday at St. Elisabeth Church at Oberstraße 67 in Hamburg.</p>
-      <figure class="map">
-        <picture>
-          <source media="(max-width: 520px)" srcset="{{ '/assets/images/map-phone.webp' | relative_url }}" width="1026" height="1260">
-          <img src="{{ '/assets/images/map-wide.webp' | relative_url }}" width="1808" height="1120" loading="lazy" alt="Map of the streets around St. Elisabeth Church, Oberstraße 67, between the underground stations Klosterstern to the north and Hallerstraße to the south">
-        </picture>
-        <figcaption>Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, via <a href="https://overturemaps.org/">Overture Maps</a></figcaption>
-      </figure>
-      <p><a class="button" data-directions href="https://www.google.com/maps/dir/?api=1&amp;destination=Kath.+Kirchengemeinde+St.+Elisabeth%2C+Oberstra%C3%9Fe+67%2C+20149+Hamburg">{% include icon.html name="navigation" %}Get directions</a></p>
-    </div>
+    <img class="location__photo" src="{{ '/assets/images/home.jpg' | relative_url }}" width="200" height="264" loading="lazy" alt="St. Elisabeth Church in Hamburg">
+    <figure class="map">
+      <picture>
+        <source media="(max-width: 430px), (min-width: 700px) and (max-width: 780px)" srcset="{{ '/assets/images/map-phone.webp' | relative_url }}" width="1026" height="1020">
+        <img src="{{ '/assets/images/map-wide.webp' | relative_url }}" width="1712" height="720" loading="lazy" alt="Map of the streets around St. Elisabeth Church, Oberstraße 67, between the underground stations Klosterstern to the north and Hallerstraße to the south">
+      </picture>
+      <figcaption>Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, via <a href="https://overturemaps.org/">Overture Maps</a></figcaption>
+    </figure>
   </div>
+  <p><a class="button" data-directions href="https://www.google.com/maps/dir/?api=1&amp;destination=Kath.+Kirchengemeinde+St.+Elisabeth%2C+Oberstra%C3%9Fe+67%2C+20149+Hamburg">{% include icon.html name="navigation" %}Get directions</a></p>
 </section>
 
 <section class="wrap section stack stack--wide">
