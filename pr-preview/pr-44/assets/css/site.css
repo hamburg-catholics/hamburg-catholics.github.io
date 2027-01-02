@@ -134,7 +134,7 @@ h2.with-icon { align-items: center; }
 .facts .with-icon { gap: 8px; }
 .facts dd { margin: 0 0 0 calc(1.25em + 8px); }
 .location { display: grid; gap: 24px; }
-.location__photo { border-radius: 8px; object-fit: cover; }
+.location__photo { width: 100%; height: 340px; border-radius: 8px; object-fit: cover; object-position: 50% 0; }
 .map { margin: 0; }
 .map { min-width: 0; }
 .map img { display: block; width: 100%; height: 340px; border-radius: 8px; object-fit: cover; }
