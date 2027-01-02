@@ -9,7 +9,7 @@ description: Catholic Mass in English every Sunday at 12 noon at St. Elisabeth C
     <div class="top__side">
       <p class="lead with-icon">{% include icon.html name="clock" %}<strong>Mass every Sunday, 12:00 noon</strong></p>
       <p class="lead with-icon">{% include icon.html name="map-pin" %}<span>St. Elisabeth Church<br>Oberstraße 67, 20149 Hamburg</span></p>
-      <a class="button" href="https://www.google.com/maps/search/?api=1&amp;query=Kath.+Kirchengemeinde+St.+Elisabeth+Hamburg">{% include icon.html name="navigation" %}Get directions</a>
+      <a class="button" data-directions href="https://www.google.com/maps/dir/?api=1&amp;destination=Kath.+Kirchengemeinde+St.+Elisabeth%2C+Oberstra%C3%9Fe+67%2C+20149+Hamburg">{% include icon.html name="navigation" %}Get directions</a>
     </div>
   </div>
 </section>
@@ -85,7 +85,14 @@ description: Catholic Mass in English every Sunday at 12 noon at St. Elisabeth C
     <div class="stack">
       <h2>Mass Time and Location</h2>
       <p>Mass is normally held in English at 12:00 noon every Sunday at St. Elisabeth Church at Oberstraße 67 in Hamburg.</p>
-      {% include embed.html class="embed--map" src="https://maps.google.com/maps?q=Kath.%20Kirchengemeinde%20St.%20Elisabeth%20Hamburg&amp;t=&amp;z=13&amp;ie=UTF8&amp;iwloc=&amp;output=embed" title="Map of St. Elisabeth Church, Hamburg" label="Show the map" service="Google Maps" icon="map" %}
+      <figure class="map">
+        <picture>
+          <source media="(max-width: 520px)" srcset="{{ '/assets/images/map-phone.webp' | relative_url }}" width="1026" height="1260">
+          <img src="{{ '/assets/images/map-wide.webp' | relative_url }}" width="1808" height="1120" loading="lazy" alt="Map of the streets around St. Elisabeth Church, Oberstraße 67, between the underground stations Klosterstern to the north and Hallerstraße to the south">
+        </picture>
+        <figcaption>Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, via <a href="https://overturemaps.org/">Overture Maps</a></figcaption>
+      </figure>
+      <p><a class="button" data-directions href="https://www.google.com/maps/dir/?api=1&amp;destination=Kath.+Kirchengemeinde+St.+Elisabeth%2C+Oberstra%C3%9Fe+67%2C+20149+Hamburg">{% include icon.html name="navigation" %}Get directions</a></p>
     </div>
   </div>
 </section>

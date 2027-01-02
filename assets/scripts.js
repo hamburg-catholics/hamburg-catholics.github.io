@@ -83,3 +83,10 @@ document.querySelectorAll('.message').forEach(function (message) {
     };
   });
 });
+
+// On an iPhone or iPad, "Get directions" opens Apple Maps. Elsewhere the link goes to Google Maps.
+if (/iPhone|iPad/.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1)) {
+  document.querySelectorAll('[data-directions]').forEach(function (link) {
+    link.href = 'https://maps.apple.com/?daddr=' + encodeURIComponent('Oberstraße 67, 20149 Hamburg');
+  });
+}
