@@ -1,0 +1,7 @@
+---
+layout: null
+---
+User-agent: *
+Disallow: /pr-preview/
+
+Sitemap: {{ site.url }}/sitemap.xml

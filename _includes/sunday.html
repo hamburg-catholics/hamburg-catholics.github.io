@@ -1,0 +1,10 @@
+<ol class="timetable">
+  {% for item in site.data.sunday %}
+  <li{% if item.highlight %} class="timetable__main"{% endif %}>
+    <span class="timetable__time">{{ item.time }}</span>
+    {% include icon.html name=item.icon badge=true %}
+    <span><strong>{{ item.name }}</strong><br>{{ item.details }}</span>
+    <span class="timetable__when">{{ item.when }}</span>
+  </li>
+  {% endfor %}
+</ol>

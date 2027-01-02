@@ -1,0 +1,35 @@
+# The Sunday timetable shown on the homepage and the Events page.
+# The homepage shows "sentence". The Events page shows "time", "details" and "when", so change both.
+# Set highlight: true on the one entry that should stand out.
+# "icon" is the name of an icon in assets/icons.svg.
+- time: "10:30"
+  name: Children’s Catechism
+  sentence: Every 1st and 3rd Sunday from 10:30 to 11:30am at the Parish Hall. (Ages 8 to 15)
+  icon: graduation-cap
+  details: Ages 8 to 15, Parish Hall, until 11:30am
+  when: 1st and 3rd Sunday
+- time: "11:15"
+  name: Confession
+  sentence: Every Sunday from 11:15 to 11:45am in the church, with Fr. Germain.
+  icon: heart-handshake
+  details: With Fr. Germain in the church, until 11:45am
+  when: Every Sunday
+- time: "12:00"
+  name: Mass in English
+  sentence: Every Sunday at 12:00 noon at St. Elisabeth Church.
+  icon: church
+  details: St. Elisabeth Church
+  when: Every Sunday
+  highlight: true
+- time: After
+  name: Young Adults
+  sentence: Every 3rd Sunday after Mass at the Parish Hall, for about an hour. (18 and older)
+  icon: users
+  details: 18 and older, Parish Hall, about an hour
+  when: 3rd Sunday
+- time: After
+  name: Coffee
+  sentence: Every 4th Sunday after Mass at the Parish Hall, for all parishioners.
+  icon: coffee
+  details: Parish Hall, for all parishioners
+  when: 4th Sunday

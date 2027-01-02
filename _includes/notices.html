@@ -1,0 +1,5 @@
+{% for notice in site.data.notices %}
+<div class="notice" data-expires="{{ notice.expires }}">
+  <p class="wrap"><strong>{{ notice.title }}:</strong> {{ notice.text }}</p>
+</div>
+{% endfor %}

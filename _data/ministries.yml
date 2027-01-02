@@ -1,0 +1,62 @@
+# The ministries, shown in full on /ministries and as a short list on the homepage.
+# "text" is Markdown.
+# "icon" is the name of an icon in assets/icons.svg.
+- name: Liturgical Service
+  icon: book-open
+  id: liturgical-service
+  summary: Serve as a lector or Eucharistic minister.
+  text: |
+    For those interested in serving in the liturgy as a lector or Eucharistic minister, please contact Anna Baumann after Mass.
+- name: Musical Choirs
+  icon: music
+  id: musical-choirs
+  summary: Two choirs lead the singing on alternating Sundays.
+  text: |
+    Our community has two instrumental choirs which lead the singing during Mass on alternating Sundays.
+    If you are interested in joining, please approach one of the choir leaders after Mass, or call them:
+
+    * Music Group I: Terry Fuercho, [040&nbsp;220&nbsp;56&nbsp;24](tel:+49402205624)
+    * Music Group II: Edwin Arano, [040&nbsp;325&nbsp;169&nbsp;00](tel:+494032516900)
+- name: Hospitality
+  icon: coffee
+  id: hospitality
+  summary: Welcome newcomers and host the monthly coffee.
+  email: hospitality@hamburg-catholics.de
+  text: |
+    The Hospitality team strives to create a welcoming atmosphere for visitors and new parishioners, and organizes our monthly coffee for all parishioners, every 4th Sunday after Mass in the Parish Hall.
+    If you’re interested in helping improve the hospitality of our parish, please contact [hospitality@hamburg-catholics.de](mailto:hospitality@hamburg-catholics.de).
+- name: Children’s Catechism
+  icon: graduation-cap
+  id: childrens-catechism
+  summary: Every 1st and 3rd Sunday from 10:30 to 11:30am. (Ages 8 to 15)
+  email: catechism@hamburg-catholics.de
+  text: |
+    Catechism classes are available for kids between 8 and 15 years old every 1st and 3rd Sunday from 10:30 to 11:30am in the Parish Hall.
+    We teach the children about our faith and try to instill a love for Jesus and his Church.
+    Catechism is also a precursor for anyone who would like to receive First Holy Communion.
+    If you’d like to join, please contact [catechism@hamburg-catholics.de](mailto:catechism@hamburg-catholics.de).
+- name: Rite of Christian Initiation of Adults
+  icon: sprout
+  id: rite-of-christian-initiation-of-adults
+  summary: For anyone interested in becoming Catholic.
+  text: |
+    RCIA is a formation program for all those interested in becoming Catholic and for adult Catholics who have never been confirmed.
+    Please speak to Fr. Germain after Mass if you are interested in this program.
+- name: Young Adults
+  icon: users
+  id: young-adults
+  summary: Every 3rd Sunday after Mass. (18 and older)
+  email: young-adults@hamburg-catholics.de
+  text: |
+    We have a Young Adults group for anyone 18 and older who share our faith, study the Bible, worship, and pray.
+    We meet every third Sunday after Mass in the Parish Hall, usually for about an hour.
+    It’s a great opportunity for anyone new to the faith or to Hamburg to get to know like-minded young adults.
+    If you’d like to join, please contact [young-adults@hamburg-catholics.de](mailto:young-adults@hamburg-catholics.de).
+- name: Leadership
+  icon: compass
+  id: leadership
+  summary: Help coordinate the community.
+  email: leadership@hamburg-catholics.de
+  text: |
+    The English-speaking community has a small leadership group that helps coordinate the activities of the community and provide for its administrative needs.
+    If you’re interested in being part of the leadership group, or if you would like to start a new ministry or activity, please contact [leadership@hamburg-catholics.de](mailto:leadership@hamburg-catholics.de).
